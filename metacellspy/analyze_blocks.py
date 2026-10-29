@@ -32,7 +32,6 @@ __all__ = [
     "compute_matrix_of_is_environment_specific_per_gene_per_metacell",
     "compute_matrix_of_is_in_environment_per_metacell_per_block",
     "compute_matrix_of_is_in_neighborhood_per_block_per_block",
-    "compute_matrix_of_is_neighborhood_distinct_per_gene_per_block",
     "compute_matrix_of_is_neighborhood_marker_per_gene_per_block",
     "compute_matrix_of_linear_fraction_per_gene_per_block",
     "compute_matrix_of_log_linear_fraction_per_gene_per_block",
@@ -423,32 +422,6 @@ def compute_matrix_of_is_in_neighborhood_per_block_per_block(
             max_blocks_in_neighborhood=max_blocks_in_neighborhood,
             max_metacells_in_neighborhood=max_metacells_in_neighborhood,
             max_total_UMIs_in_neighborhood=max_total_UMIs_in_neighborhood,
-            overwrite=overwrite,
-        ),
-    )
-
-
-def compute_matrix_of_is_neighborhood_distinct_per_gene_per_block(
-    daf: DafWriter,
-    *,
-    min_distinct_gene_max_fraction: float | DefaultValue = DEFAULT,
-    min_distinct_gene_mean_fold: float | DefaultValue = DEFAULT,
-    min_significant_gene_UMIs: int | DefaultValue = DEFAULT,
-    gene_fraction_regularization: float | DefaultValue = DEFAULT,
-    overwrite: bool | DefaultValue = DEFAULT,
-) -> None:
-    """
-    Compute and set ``matrix_of_is_neighborhood_distinct_per_gene_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_is_neighborhood_distinct_per_gene_per_block!>`__
-    for details.
-    """
-    jl.Metacells.compute_matrix_of_is_neighborhood_distinct_per_gene_per_block_b(
-        daf,
-        **_given(
-            min_distinct_gene_max_fraction=min_distinct_gene_max_fraction,
-            min_distinct_gene_mean_fold=min_distinct_gene_mean_fold,
-            min_significant_gene_UMIs=min_significant_gene_UMIs,
-            gene_fraction_regularization=gene_fraction_regularization,
             overwrite=overwrite,
         ),
     )
