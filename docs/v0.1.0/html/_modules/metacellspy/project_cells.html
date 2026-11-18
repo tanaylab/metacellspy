@@ -91,8 +91,8 @@
 <span class="n">__all__</span> <span class="o">=</span> <span class="p">[</span>
     <span class="s2">"compute_cells_projection"</span><span class="p">,</span>
     <span class="s2">"compute_matrix_of_correlation_between_neighborhood_cells_and_projected_metacells_per_gene_per_projected_block"</span><span class="p">,</span>
+    <span class="s2">"compute_tensor_of_UMIs_per_block_per_module_per_metacell"</span><span class="p">,</span>
     <span class="s2">"compute_vector_of_correlation_between_cells_and_projected_metacells"</span><span class="p">,</span>
-    <span class="s2">"compute_vector_of_is_deviant_per_cell"</span><span class="p">,</span>
 <span class="p">]</span>
 
 
@@ -104,11 +104,16 @@
     <span class="n">atlas_daf</span><span class="p">:</span> <span class="n">DafReader</span><span class="p">,</span>
     <span class="n">gene_fraction_regularization</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="n">DefaultValue</span> <span class="o">=</span> <span class="n">DEFAULT</span><span class="p">,</span>
     <span class="n">std_UMIs_regularization</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="n">DefaultValue</span> <span class="o">=</span> <span class="n">DEFAULT</span><span class="p">,</span>
+    <span class="n">min_outlier_fold</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="n">DefaultValue</span> <span class="o">=</span> <span class="n">DEFAULT</span><span class="p">,</span>
+    <span class="n">min_foreign_outlier_fold</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="n">DefaultValue</span> <span class="o">=</span> <span class="n">DEFAULT</span><span class="p">,</span>
+    <span class="n">outlier_UMIs_regularization</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="n">DefaultValue</span> <span class="o">=</span> <span class="n">DEFAULT</span><span class="p">,</span>
+    <span class="n">outlier_min_significant_UMIs</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="n">DefaultValue</span> <span class="o">=</span> <span class="n">DEFAULT</span><span class="p">,</span>
+    <span class="n">max_modules_z_score</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="n">DefaultValue</span> <span class="o">=</span> <span class="n">DEFAULT</span><span class="p">,</span>
     <span class="n">overwrite</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">|</span> <span class="n">DefaultValue</span> <span class="o">=</span> <span class="n">DEFAULT</span><span class="p">,</span>
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">"""</span>
-<span class="sd">    Compute and set ``vector_of_projected_metacell_per_cell``, ``vector_of_projected_block_per_cell`` and</span>
-<span class="sd">    ``vector_of_projected_modules_z_score_per_cell``. See the Julia</span>
+<span class="sd">    Compute and set ``vector_of_projected_metacell_per_cell``, ``vector_of_projected_block_per_cell``,</span>
+<span class="sd">    ``vector_of_projected_modules_z_score_per_cell`` and ``vector_of_is_deviant_per_cell``. See the Julia</span>
 <span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/project_cells.html#Metacells.ProjectCells.compute_cells_projection!&gt;`__</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
@@ -118,6 +123,11 @@
         <span class="o">**</span><span class="n">_given</span><span class="p">(</span>
             <span class="n">gene_fraction_regularization</span><span class="o">=</span><span class="n">gene_fraction_regularization</span><span class="p">,</span>
             <span class="n">std_UMIs_regularization</span><span class="o">=</span><span class="n">std_UMIs_regularization</span><span class="p">,</span>
+            <span class="n">min_outlier_fold</span><span class="o">=</span><span class="n">min_outlier_fold</span><span class="p">,</span>
+            <span class="n">min_foreign_outlier_fold</span><span class="o">=</span><span class="n">min_foreign_outlier_fold</span><span class="p">,</span>
+            <span class="n">outlier_UMIs_regularization</span><span class="o">=</span><span class="n">outlier_UMIs_regularization</span><span class="p">,</span>
+            <span class="n">outlier_min_significant_UMIs</span><span class="o">=</span><span class="n">outlier_min_significant_UMIs</span><span class="p">,</span>
+            <span class="n">max_modules_z_score</span><span class="o">=</span><span class="n">max_modules_z_score</span><span class="p">,</span>
             <span class="n">overwrite</span><span class="o">=</span><span class="n">overwrite</span><span class="p">,</span>
         <span class="p">),</span>
     <span class="p">)</span></div>
@@ -155,6 +165,27 @@
 
 
 
+<div class="viewcode-block" id="compute_tensor_of_UMIs_per_block_per_module_per_metacell">
+<a class="viewcode-back" href="../../project_cells.html#metacellspy.project_cells.compute_tensor_of_UMIs_per_block_per_module_per_metacell">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">compute_tensor_of_UMIs_per_block_per_module_per_metacell</span><span class="p">(</span>  <span class="c1"># pylint: disable=invalid-name</span>
+    <span class="n">daf</span><span class="p">:</span> <span class="n">DafWriter</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">overwrite</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">|</span> <span class="n">DefaultValue</span> <span class="o">=</span> <span class="n">DEFAULT</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Compute and set ``tensor_of_UMIs_per_block_per_module_per_metacell``. See the Julia</span>
+<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/project_cells.html#Metacells.ProjectCells.compute_tensor_of_UMIs_per_block_per_module_per_metacell!&gt;`__</span>
+<span class="sd">    for details.</span>
+<span class="sd">    """</span>
+    <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">compute_tensor_of_UMIs_per_block_per_module_per_metacell_b</span><span class="p">(</span>
+        <span class="n">daf</span><span class="p">,</span>
+        <span class="o">**</span><span class="n">_given</span><span class="p">(</span>
+            <span class="n">overwrite</span><span class="o">=</span><span class="n">overwrite</span><span class="p">,</span>
+        <span class="p">),</span>
+    <span class="p">)</span></div>
+
+
+
 <div class="viewcode-block" id="compute_vector_of_correlation_between_cells_and_projected_metacells">
 <a class="viewcode-back" href="../../project_cells.html#metacellspy.project_cells.compute_vector_of_correlation_between_cells_and_projected_metacells">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">compute_vector_of_correlation_between_cells_and_projected_metacells</span><span class="p">(</span>
@@ -174,39 +205,6 @@
         <span class="n">atlas_daf</span><span class="o">=</span><span class="n">atlas_daf</span><span class="p">,</span>
         <span class="o">**</span><span class="n">_given</span><span class="p">(</span>
             <span class="n">gene_fraction_regularization</span><span class="o">=</span><span class="n">gene_fraction_regularization</span><span class="p">,</span>
-            <span class="n">overwrite</span><span class="o">=</span><span class="n">overwrite</span><span class="p">,</span>
-        <span class="p">),</span>
-    <span class="p">)</span></div>
-
-
-
-<div class="viewcode-block" id="compute_vector_of_is_deviant_per_cell">
-<a class="viewcode-back" href="../../project_cells.html#metacellspy.project_cells.compute_vector_of_is_deviant_per_cell">[docs]</a>
-<span class="k">def</span><span class="w"> </span><span class="nf">compute_vector_of_is_deviant_per_cell</span><span class="p">(</span>
-    <span class="o">*</span><span class="p">,</span>
-    <span class="n">query_daf</span><span class="p">:</span> <span class="n">DafWriter</span><span class="p">,</span>
-    <span class="n">atlas_daf</span><span class="p">:</span> <span class="n">DafReader</span><span class="p">,</span>
-    <span class="n">min_outlier_fold</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="n">DefaultValue</span> <span class="o">=</span> <span class="n">DEFAULT</span><span class="p">,</span>
-    <span class="n">min_foreign_outlier_fold</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="n">DefaultValue</span> <span class="o">=</span> <span class="n">DEFAULT</span><span class="p">,</span>
-    <span class="n">outlier_UMIs_regularization</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="n">DefaultValue</span> <span class="o">=</span> <span class="n">DEFAULT</span><span class="p">,</span>
-    <span class="n">outlier_min_significant_UMIs</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="n">DefaultValue</span> <span class="o">=</span> <span class="n">DEFAULT</span><span class="p">,</span>
-    <span class="n">max_modules_z_score</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="n">DefaultValue</span> <span class="o">=</span> <span class="n">DEFAULT</span><span class="p">,</span>
-    <span class="n">overwrite</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">|</span> <span class="n">DefaultValue</span> <span class="o">=</span> <span class="n">DEFAULT</span><span class="p">,</span>
-<span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">"""</span>
-<span class="sd">    Compute and set ``vector_of_is_deviant_per_cell``. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/project_cells.html#Metacells.ProjectCells.compute_vector_of_is_deviant_per_cell!&gt;`__</span>
-<span class="sd">    for details.</span>
-<span class="sd">    """</span>
-    <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">compute_vector_of_is_deviant_per_cell_b</span><span class="p">(</span>
-        <span class="n">query_daf</span><span class="o">=</span><span class="n">query_daf</span><span class="p">,</span>
-        <span class="n">atlas_daf</span><span class="o">=</span><span class="n">atlas_daf</span><span class="p">,</span>
-        <span class="o">**</span><span class="n">_given</span><span class="p">(</span>
-            <span class="n">min_outlier_fold</span><span class="o">=</span><span class="n">min_outlier_fold</span><span class="p">,</span>
-            <span class="n">min_foreign_outlier_fold</span><span class="o">=</span><span class="n">min_foreign_outlier_fold</span><span class="p">,</span>
-            <span class="n">outlier_UMIs_regularization</span><span class="o">=</span><span class="n">outlier_UMIs_regularization</span><span class="p">,</span>
-            <span class="n">outlier_min_significant_UMIs</span><span class="o">=</span><span class="n">outlier_min_significant_UMIs</span><span class="p">,</span>
-            <span class="n">max_modules_z_score</span><span class="o">=</span><span class="n">max_modules_z_score</span><span class="p">,</span>
             <span class="n">overwrite</span><span class="o">=</span><span class="n">overwrite</span><span class="p">,</span>
         <span class="p">),</span>
     <span class="p">)</span></div>

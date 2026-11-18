@@ -40,6 +40,7 @@ def import_base_metacells(
     metacells_daf: DafWriter,
     metacell_per_cell: np.ndarray,
     empty_metacells: StorageScalar | Collection[StorageScalar] | None | DefaultValue = DEFAULT,
+    min_cells_in_metacell: int | DefaultValue = DEFAULT,
     overwrite: bool | DefaultValue = DEFAULT,
 ) -> None:
     """
@@ -53,6 +54,7 @@ def import_base_metacells(
         metacell_per_cell=_to_julia_array(metacell_per_cell),
         **_given(
             empty_metacells=_to_julia_scalar_or_collection(empty_metacells),
+            min_cells_in_metacell=min_cells_in_metacell,
             overwrite=overwrite,
         ),
     )
