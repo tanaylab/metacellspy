@@ -91,7 +91,6 @@
 <span class="n">__all__</span> <span class="o">=</span> <span class="p">[</span>
     <span class="s2">"compute_cells_projection"</span><span class="p">,</span>
     <span class="s2">"compute_matrix_of_correlation_between_neighborhood_cells_and_projected_metacells_per_gene_per_projected_block"</span><span class="p">,</span>
-    <span class="s2">"compute_tensor_of_UMIs_per_block_per_module_per_metacell"</span><span class="p">,</span>
     <span class="s2">"compute_vector_of_correlation_between_cells_and_projected_metacells"</span><span class="p">,</span>
 <span class="p">]</span>
 
@@ -160,27 +159,6 @@
             <span class="n">min_neighborhood_query_cells</span><span class="o">=</span><span class="n">min_neighborhood_query_cells</span><span class="p">,</span>
             <span class="n">overwrite</span><span class="o">=</span><span class="n">overwrite</span><span class="p">,</span>
             <span class="nb">bin</span><span class="o">=</span><span class="nb">bin</span><span class="p">,</span>
-        <span class="p">),</span>
-    <span class="p">)</span></div>
-
-
-
-<div class="viewcode-block" id="compute_tensor_of_UMIs_per_block_per_module_per_metacell">
-<a class="viewcode-back" href="../../project_cells.html#metacellspy.project_cells.compute_tensor_of_UMIs_per_block_per_module_per_metacell">[docs]</a>
-<span class="k">def</span><span class="w"> </span><span class="nf">compute_tensor_of_UMIs_per_block_per_module_per_metacell</span><span class="p">(</span>  <span class="c1"># pylint: disable=invalid-name</span>
-    <span class="n">daf</span><span class="p">:</span> <span class="n">DafWriter</span><span class="p">,</span>
-    <span class="o">*</span><span class="p">,</span>
-    <span class="n">overwrite</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">|</span> <span class="n">DefaultValue</span> <span class="o">=</span> <span class="n">DEFAULT</span><span class="p">,</span>
-<span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">"""</span>
-<span class="sd">    Compute and set ``tensor_of_UMIs_per_block_per_module_per_metacell``. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/project_cells.html#Metacells.ProjectCells.compute_tensor_of_UMIs_per_block_per_module_per_metacell!&gt;`__</span>
-<span class="sd">    for details.</span>
-<span class="sd">    """</span>
-    <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">compute_tensor_of_UMIs_per_block_per_module_per_metacell_b</span><span class="p">(</span>
-        <span class="n">daf</span><span class="p">,</span>
-        <span class="o">**</span><span class="n">_given</span><span class="p">(</span>
-            <span class="n">overwrite</span><span class="o">=</span><span class="n">overwrite</span><span class="p">,</span>
         <span class="p">),</span>
     <span class="p">)</span></div>
 

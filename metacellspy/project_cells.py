@@ -18,7 +18,6 @@ from .julia_import import jl
 __all__ = [
     "compute_cells_projection",
     "compute_matrix_of_correlation_between_neighborhood_cells_and_projected_metacells_per_gene_per_projected_block",
-    "compute_tensor_of_UMIs_per_block_per_module_per_metacell",
     "compute_vector_of_correlation_between_cells_and_projected_metacells",
 ]
 
@@ -82,24 +81,6 @@ def compute_matrix_of_correlation_between_neighborhood_cells_and_projected_metac
             min_neighborhood_query_cells=min_neighborhood_query_cells,
             overwrite=overwrite,
             bin=bin,
-        ),
-    )
-
-
-def compute_tensor_of_UMIs_per_block_per_module_per_metacell(  # pylint: disable=invalid-name
-    daf: DafWriter,
-    *,
-    overwrite: bool | DefaultValue = DEFAULT,
-) -> None:
-    """
-    Compute and set ``tensor_of_UMIs_per_block_per_module_per_metacell``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/project_cells.html#Metacells.ProjectCells.compute_tensor_of_UMIs_per_block_per_module_per_metacell!>`__
-    for details.
-    """
-    jl.Metacells.compute_tensor_of_UMIs_per_block_per_module_per_metacell_b(
-        daf,
-        **_given(
-            overwrite=overwrite,
         ),
     )
 

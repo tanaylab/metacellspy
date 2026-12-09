@@ -147,6 +147,7 @@
     <span class="n">full_daf</span><span class="p">:</span> <span class="n">DafReader</span><span class="p">,</span>
     <span class="n">focus_daf</span><span class="p">:</span> <span class="n">DafWriter</span><span class="p">,</span>
     <span class="n">excluded_contract</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">packed</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">|</span> <span class="n">DefaultValue</span> <span class="o">=</span> <span class="n">DEFAULT</span><span class="p">,</span>
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Copy the data of the ``full_daf`` into the ``focus_daf``, restricted to the focus metacells and cells, except for</span>
@@ -158,6 +159,7 @@
         <span class="n">full_daf</span><span class="o">=</span><span class="n">full_daf</span><span class="p">,</span>
         <span class="n">focus_daf</span><span class="o">=</span><span class="n">focus_daf</span><span class="p">,</span>
         <span class="n">excluded_contract</span><span class="o">=</span><span class="n">excluded_contract</span><span class="p">,</span>
+        <span class="o">**</span><span class="n">_given</span><span class="p">(</span><span class="n">packed</span><span class="o">=</span><span class="n">packed</span><span class="p">),</span>
     <span class="p">)</span></div>
 
 </pre></div>
