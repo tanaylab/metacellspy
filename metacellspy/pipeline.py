@@ -80,6 +80,7 @@ def focus_metacells(
     full_daf: DafWriter,
     focus_daf: DafWriter,
     max_redundant_fold: float | DefaultValue = DEFAULT,
+    packed: bool | None | DefaultValue = DEFAULT,
     overwrite: bool | DefaultValue = DEFAULT,
 ) -> None:
     """
@@ -93,6 +94,7 @@ def focus_metacells(
         focus_daf=focus_daf,
         **_given(
             max_redundant_fold=max_redundant_fold,
+            packed=packed,
             overwrite=overwrite,
         ),
     )

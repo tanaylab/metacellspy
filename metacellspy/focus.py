@@ -69,6 +69,7 @@ def copy_focus_metacells_data(
     full_daf: DafReader,
     focus_daf: DafWriter,
     excluded_contract: Any,
+    packed: bool | None | DefaultValue = DEFAULT,
 ) -> None:
     """
     Copy the data of the ``full_daf`` into the ``focus_daf``, restricted to the focus metacells and cells, except for
@@ -80,4 +81,5 @@ def copy_focus_metacells_data(
         full_daf=full_daf,
         focus_daf=focus_daf,
         excluded_contract=excluded_contract,
+        **_given(packed=packed),
     )

@@ -58,6 +58,7 @@ def import_cells_h5ad(
     min_sparse_saving_fraction: float | DefaultValue = DEFAULT,
     overwrite: bool | DefaultValue = DEFAULT,
     insist: bool | DefaultValue = DEFAULT,
+    packed: bool | None | DefaultValue = DEFAULT,
 ) -> np.ndarray | None:
     """
     Import an ``AnnData`` based cells dataset into a destination ``daf`` data set, and return the ``metacell_name`` per
@@ -75,6 +76,7 @@ def import_cells_h5ad(
             min_sparse_saving_fraction=min_sparse_saving_fraction,
             overwrite=overwrite,
             insist=insist,
+            packed=packed,
         ),
     )
     if metacell_per_cell is None:
@@ -92,6 +94,7 @@ def import_metacells_h5ad(
     min_sparse_saving_fraction: float | DefaultValue = DEFAULT,
     overwrite: bool | DefaultValue = DEFAULT,
     insist: bool | DefaultValue = DEFAULT,
+    packed: bool | None | DefaultValue = DEFAULT,
 ) -> None:
     """
     Import an ``AnnData`` based metacells dataset into a destination ``daf`` data set. See the Julia
@@ -108,6 +111,7 @@ def import_metacells_h5ad(
             min_sparse_saving_fraction=min_sparse_saving_fraction,
             overwrite=overwrite,
             insist=insist,
+            packed=packed,
         ),
     )
 
