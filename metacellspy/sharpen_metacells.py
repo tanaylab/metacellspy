@@ -88,9 +88,9 @@ def compute_matrix_of_n_cells_per_prev_metacell_type_per_metacell_type(
 
 
 def compute_vector_of_global_flow_order_per_type(
+    *,
     final_daf: DafReader,
     daf_per_round: Sequence[DafReader],
-    *,
     output_daf: DafWriter,
     restarts: int | DefaultValue = DEFAULT,
     rng: int | DefaultValue = DEFAULT,
@@ -103,8 +103,8 @@ def compute_vector_of_global_flow_order_per_type(
     for details.
     """
     jl.Metacells.compute_vector_of_global_flow_order_per_type_b(
-        final_daf,
-        jl.DafPy._to_daf_readers(list(daf_per_round)),
+        final_daf=final_daf,
+        daf_per_round=jl.DafPy._to_daf_readers(list(daf_per_round)),
         output_daf=output_daf,
         **_given(
             restarts=restarts,
