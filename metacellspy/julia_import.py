@@ -42,10 +42,12 @@ if _METACELLSPY_GLUE is None:
     with open(_GLUE_PROJECT_PATH, "rb") as glue_project_file:
         _GLUE_PACKAGES = tomllib.load(glue_project_file)["deps"]
     # Everything is imported rather than ``using``, so no package's exports leak into Julia's ``Main``. This keeps
-    # ``Main`` clear for other Python packages that wrap Julia packages and are used in the same session.
-    for package in ["MetacellsPy"] + sorted(_GLUE_PACKAGES):
+    # ``Main`` clear for other Python packages that wrap Julia packages and are used in the same session. The packages
+    # ``MetacellsPy`` uses are imported through it, since the Julia environment need not list them itself.
+    jl.seval("import MetacellsPy")
+    for package in sorted(_GLUE_PACKAGES):
         if package != "PrecompileTools":
-            jl.seval("import " + package)
+            jl.seval("import MetacellsPy." + package)
 
 
 def _rng(rng: int | DefaultValue) -> Any:
