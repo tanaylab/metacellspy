@@ -1,6 +1,6 @@
 """
 Import ``AnnData`` based data sets. See the Julia
-`documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/anndata_format.html>`__ for details.
+:jl:`documentation <anndata_format.html>` for details.
 """
 
 from typing import Any
@@ -34,7 +34,7 @@ __all__ = [
 #: ``(axis, name)`` pair is a vector, and a ``(rows_axis, columns_axis, name)`` triple is a matrix.
 #: The axes are named as ``Daf`` names them - ``cell``, ``gene``, ``metacell`` - and not as
 #: ``AnnData`` names them. See the Julia
-#: `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/anndata_format.html#Metacells.AnnDataFormat.CopyAnnData>`__
+#: :jl:`documentation <anndata_format.html#Metacells.AnnDataFormat.CopyAnnData>`
 #: for details.
 CopyAnnData = Mapping[PropertyKey, Tuple[str, StorageScalar | None] | None]
 
@@ -63,7 +63,7 @@ def import_cells_h5ad(
     """
     Import an ``AnnData`` based cells dataset into a destination ``daf`` data set, and return the ``metacell_name`` per
     cell it holds, which is not imported. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/anndata_format.html#Metacells.AnnDataFormat.import_cells_h5ad!>`__
+    :jl:`documentation <anndata_format.html#Metacells.AnnDataFormat.import_cells_h5ad!>`
     for details.
     """
     metacell_per_cell = jl.Metacells.import_cells_h5ad_b(
@@ -98,7 +98,7 @@ def import_metacells_h5ad(
 ) -> None:
     """
     Import an ``AnnData`` based metacells dataset into a destination ``daf`` data set. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/anndata_format.html#Metacells.AnnDataFormat.import_metacells_h5ad!>`__
+    :jl:`documentation <anndata_format.html#Metacells.AnnDataFormat.import_metacells_h5ad!>`
     for details.
     """
     jl.Metacells.import_metacells_h5ad_b(
@@ -123,7 +123,7 @@ def import_gene_masks_per_type(
 ) -> None:
     """
     Convert per-gene masks which name a type in their own name into a per-gene-per-type matrix. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/anndata_format.html#Metacells.AnnDataFormat.import_gene_masks_per_type!>`__
+    :jl:`documentation <anndata_format.html#Metacells.AnnDataFormat.import_gene_masks_per_type!>`
     for details.
     """
     jl.Metacells.import_gene_masks_per_type_b(daf, **_given(type_axis=type_axis))
@@ -142,7 +142,7 @@ def import_type_colors_csv(
     Create a ``type_axis`` out of a csv file, which is the authority on which types there are, what they are called,
     and in what order they are listed. An empty ``property`` value means the entry has no type; data spelling that some
     other way should be passed through ``dafpy.unify_empty_vector_values`` first. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/anndata_format.html#Metacells.AnnDataFormat.import_type_colors_csv!>`__
+    :jl:`documentation <anndata_format.html#Metacells.AnnDataFormat.import_type_colors_csv!>`
     for details.
     """
     jl.Metacells.import_type_colors_csv_b(

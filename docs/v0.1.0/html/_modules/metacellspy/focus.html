@@ -73,7 +73,7 @@
   <h1>Source code for metacellspy.focus</h1><div class="highlight"><pre>
 <span></span><span class="sd">"""</span>
 <span class="sd">Reduce a large set of metacells to a smaller, non-redundant focus set. See the Julia</span>
-<span class="sd">`documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/focus.html&gt;`__ for details.</span>
+<span class="sd">:jl:`documentation &lt;focus.html&gt;` for details.</span>
 <span class="sd">"""</span>
 
 <span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Any</span>
@@ -115,7 +115,7 @@
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Choose the focus metacells of the ``full_daf``, and create the focus axes and skeleton genes mask of the</span>
 <span class="sd">    ``focus_daf``. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/focus.html#Metacells.Focus.compute_focus_metacells!&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;focus.html#Metacells.Focus.compute_focus_metacells!&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">compute_focus_metacells_b</span><span class="p">(</span>
@@ -152,7 +152,7 @@
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Copy the data of the ``full_daf`` into the ``focus_daf``, restricted to the focus metacells and cells, except for</span>
 <span class="sd">    the outputs of the ``excluded_contract`` (a Julia ``Contract``, e.g. of ``prepare_metacells``). See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/focus.html#Metacells.Focus.copy_focus_metacells_data!&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;focus.html#Metacells.Focus.copy_focus_metacells_data!&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">copy_focus_metacells_data_b</span><span class="p">(</span>

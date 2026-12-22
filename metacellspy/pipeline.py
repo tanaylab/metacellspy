@@ -1,6 +1,6 @@
 """
 Run whole stages of the metacells pipeline. See the Julia
-`documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html>`__ for details.
+:jl:`documentation <pipeline.html>` for details.
 """
 
 from typing import Any
@@ -45,7 +45,7 @@ def import_base_metacells(
 ) -> None:
     """
     Bring in the base metacells the sharpening pipeline starts with. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html#Metacells.Pipeline.import_base_metacells!>`__
+    :jl:`documentation <pipeline.html#Metacells.Pipeline.import_base_metacells!>`
     for details.
     """
     jl.Metacells.import_base_metacells_b(
@@ -64,7 +64,7 @@ def prepare_metacells(daf: DafWriter, *, overwrite: bool | DefaultValue = DEFAUL
     """
     Aggregate the cells of each metacell into the metacell, and find the marker genes and how they correlate with
     each other. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html#Metacells.Pipeline.prepare_metacells!>`__
+    :jl:`documentation <pipeline.html#Metacells.Pipeline.prepare_metacells!>`
     for details.
     """
     jl.Metacells.prepare_metacells_b(
@@ -86,7 +86,7 @@ def focus_metacells(
     """
     Reduce the metacells of ``full_daf`` to a non-redundant focus set in ``focus_daf``, which can then be analyzed and
     sharpened like any other metacells. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html#Metacells.Pipeline.focus_metacells!>`__
+    :jl:`documentation <pipeline.html#Metacells.Pipeline.focus_metacells!>`
     for details.
     """
     jl.Metacells.focus_metacells_b(
@@ -111,7 +111,7 @@ def analyze_metacells(
 ) -> None:
     """
     Compute more advanced properties based on the metacells, taking into account gene masks. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html#Metacells.Pipeline.analyze_metacells!>`__
+    :jl:`documentation <pipeline.html#Metacells.Pipeline.analyze_metacells!>`
     for details.
     """
     jl.Metacells.analyze_metacells_b(
@@ -135,7 +135,7 @@ def qc_metacells(
     """
     Say how well the metacells describe the cells they were aggregated from, judged in the locations of the manifold
     the ``score_daf`` repository laid out. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html#Metacells.Pipeline.qc_metacells!>`__
+    :jl:`documentation <pipeline.html#Metacells.Pipeline.qc_metacells!>`
     for details.
     """
     jl.Metacells.qc_metacells_b(
@@ -155,7 +155,7 @@ def prepare_atlas(
 ) -> None:
     """
     Prepare analyzed metacells to serve as the atlas that cells are projected onto. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html#Metacells.Pipeline.prepare_atlas!>`__
+    :jl:`documentation <pipeline.html#Metacells.Pipeline.prepare_atlas!>`
     for details.
     """
     jl.Metacells.prepare_atlas_b(
@@ -182,7 +182,7 @@ def sharpen_round(
     """
     Run one round of sharpening: regroup the cells into new metacells, aggregate and analyze them, and score them
     against the ``score_daf``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html#Metacells.Pipeline.sharpen_round!>`__
+    :jl:`documentation <pipeline.html#Metacells.Pipeline.sharpen_round!>`
     for details.
     """
     jl.Metacells.sharpen_round_b(
@@ -205,7 +205,7 @@ class SharpeningRound:  # pylint: disable=too-many-instance-attributes
     One round of the :py:func:`sharpening_rounds`. The ``index`` is the number of the round, starting at 1. The
     ``previous_daf`` is the metacells of the round before this one. The ``metacells_prefix`` and the ``blocks_prefix``
     are this round's prefixes. The rest are as given to :py:func:`sharpening_rounds`. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html#Metacells.Pipeline.SharpeningRound>`__
+    :jl:`documentation <pipeline.html#Metacells.Pipeline.SharpeningRound>`
     for details.
     """
 
@@ -234,7 +234,7 @@ class SharpeningRound:  # pylint: disable=too-many-instance-attributes
         """
         Run this round, creating a repository with the ``name`` in the round's ``directory``, and return it. Any of the
         round's parameters can be overridden for this round only. See the Julia
-        `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html#Metacells.Pipeline.run!>`__
+        :jl:`documentation <pipeline.html#Metacells.Pipeline.run!>`
         for details.
         """
         sharp_daf = wrap_daf(
@@ -279,7 +279,7 @@ def sharpening_rounds(
             metacells_daf = sharpening_round.run(f"metacells.R{sharpening_round.index}")
 
     See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html#Metacells.Pipeline.sharpening_rounds>`__
+    :jl:`documentation <pipeline.html#Metacells.Pipeline.sharpening_rounds>`
     for details.
     """
     rounds = jl.Metacells.sharpening_rounds(

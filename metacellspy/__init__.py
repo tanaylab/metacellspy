@@ -1,6 +1,6 @@
 """
 Metacell analysis, wrapping the `Metacells.jl <https://github.com/tanaylab/Metacells.jl>`__ Julia
-package. See its `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/index.html>`__ for
+package. See its :jl:`documentation <index.html>` for
 what each computation does.
 
 The API is the same as the Julia one, with the following adaptations:
@@ -19,7 +19,7 @@ The API is the same as the Julia one, with the following adaptations:
 
 * The contracts, which declare what data each computation reads and writes, are not exposed, as they
   are only usable from Julia. See the
-  `contracts <https://tanaylab.github.io/Metacells.jl/v0.1.0/contracts.html>`__ documentation for
+  :jl:`contracts <contracts.html>` documentation for
   the vocabulary of what lives in a repository.
 
 This is unrelated to the `metacells <https://github.com/tanaylab/metacells>`__ Python package, which

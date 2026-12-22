@@ -1,6 +1,6 @@
 """
 The default values used by the computations. See the Julia
-`documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/defaults.html>`__ for details.
+:jl:`documentation <defaults.html>` for details.
 
 These are a snapshot taken when this module is imported, and are informational only. The wrappers
 never pass them on, so Julia always applies whatever value is bound at the time of the call.

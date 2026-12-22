@@ -1,6 +1,6 @@
 """
 Group genes into modules of each block. See the Julia
-`documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/compute_modules.html>`__ for details.
+:jl:`documentation <compute_modules.html>` for details.
 """
 
 from dafpy import DafWriter
@@ -33,7 +33,7 @@ def compute_blocks_modules(
     Compute and set ``vector_of_anchor_per_module``, ``matrix_of_is_found_per_module_per_block``,
     ``matrix_of_module_per_gene_per_block``, and (if ``module_status`` is specified),
     ``matrix_of_module_status_per_gene_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/compute_modules.html#Metacells.ComputeModules.compute_blocks_modules!>`__
+    :jl:`documentation <compute_modules.html#Metacells.ComputeModules.compute_blocks_modules!>`
     for details.
     """
     jl.Metacells.compute_blocks_modules_b(

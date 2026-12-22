@@ -1,6 +1,6 @@
 """
 Compute per-module data. See the Julia
-`documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_modules.html>`__ for details.
+:jl:`documentation <analyze_modules.html>` for details.
 """
 
 from dafpy import DafWriter
@@ -30,9 +30,9 @@ def compute_matrix_of_cells_dispersion_per_metacell_per_module(
 ) -> None:
     """
     Compute and set ``matrix_of_cells_dispersion_per_metacell_per_module``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_modules.html#Metacells.AnalyzeModules.compute_matrix_of_cells_dispersion_per_metacell_per_module!>`__
+    :jl:`documentation <analyze_modules.html#Metacells.AnalyzeModules.compute_matrix_of_cells_dispersion_per_metacell_per_module!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_matrix_of_cells_dispersion_per_metacell_per_module_b(
         daf,
         **_given(
@@ -50,7 +50,7 @@ def compute_matrix_of_n_genes_per_module_per_block(
 ) -> None:
     """
     Compute and set ``matrix_of_n_genes_per_module_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_modules.html#Metacells.AnalyzeModules.compute_matrix_of_n_genes_per_module_per_block!>`__
+    :jl:`documentation <analyze_modules.html#Metacells.AnalyzeModules.compute_matrix_of_n_genes_per_module_per_block!>`
     for details.
     """
     jl.Metacells.compute_matrix_of_n_genes_per_module_per_block_b(
@@ -71,9 +71,9 @@ def compute_stats_of_euclidean_modules_cells_distance_per_metacell(
     Compute and set ``vector_of_mean_euclidean_modules_cells_distance_per_metacell``,
     ``vector_of_std_euclidean_modules_cells_distance_per_metacell`` and ``vector_of_metacell_modules_z_score_per_cell``.
     See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_modules.html#Metacells.AnalyzeModules.compute_stats_of_euclidean_modules_cells_distance_per_metacell!>`__
+    :jl:`documentation <analyze_modules.html#Metacells.AnalyzeModules.compute_stats_of_euclidean_modules_cells_distance_per_metacell!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_stats_of_euclidean_modules_cells_distance_per_metacell_b(
         daf,
         **_given(
@@ -91,9 +91,9 @@ def compute_stats_of_linear_fraction_in_environment_cells_per_module_per_block(
     """
     Compute and set ``matrix_of_mean_linear_fraction_in_environment_cells_per_module_per_block`` and and set
     ``matrix_of_std_linear_fraction_in_environment_cells_per_module_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_modules.html#Metacells.AnalyzeModules.compute_stats_of_linear_fraction_in_environment_cells_per_module_per_block!>`__
+    :jl:`documentation <analyze_modules.html#Metacells.AnalyzeModules.compute_stats_of_linear_fraction_in_environment_cells_per_module_per_block!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_stats_of_linear_fraction_in_environment_cells_per_module_per_block_b(
         daf,
         **_given(
@@ -110,9 +110,9 @@ def compute_stats_of_linear_fraction_in_neighborhood_cells_per_module_per_block(
     """
     Compute and set ``matrix_of_mean_linear_fraction_in_neighborhood_cells_per_module_per_block`` and and set
     ``matrix_of_std_linear_fraction_in_neighborhood_cells_per_module_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_modules.html#Metacells.AnalyzeModules.compute_stats_of_linear_fraction_in_neighborhood_cells_per_module_per_block!>`__
+    :jl:`documentation <analyze_modules.html#Metacells.AnalyzeModules.compute_stats_of_linear_fraction_in_neighborhood_cells_per_module_per_block!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_stats_of_linear_fraction_in_neighborhood_cells_per_module_per_block_b(
         daf,
         **_given(
@@ -129,9 +129,9 @@ def compute_tensor_of_mean_cells_z_score_per_block_per_module_per_metacell(
 ) -> None:
     """
     Compute and set ``tensor_of_mean_cells_z_score_per_block_per_module_per_metacell``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_modules.html#Metacells.AnalyzeModules.compute_tensor_of_mean_cells_z_score_per_block_per_module_per_metacell!>`__
+    :jl:`documentation <analyze_modules.html#Metacells.AnalyzeModules.compute_tensor_of_mean_cells_z_score_per_block_per_module_per_metacell!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_tensor_of_mean_cells_z_score_per_block_per_module_per_metacell_b(
         daf,
         **_given(
@@ -148,7 +148,7 @@ def compute_vector_of_n_modules_per_block(
 ) -> None:
     """
     Compute and set ``vector_of_n_modules_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_modules.html#Metacells.AnalyzeModules.compute_vector_of_n_modules_per_block!>`__
+    :jl:`documentation <analyze_modules.html#Metacells.AnalyzeModules.compute_vector_of_n_modules_per_block!>`
     for details.
     """
     jl.Metacells.compute_vector_of_n_modules_per_block_b(

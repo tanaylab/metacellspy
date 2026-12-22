@@ -1,6 +1,6 @@
 """
 Project cells onto an atlas. See the Julia
-`documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/project_cells.html>`__ for details.
+:jl:`documentation <project_cells.html>` for details.
 """
 
 # Some computations here take the same keywords as ones in ``sharpen_metacells.py``, which makes the shared wrapping
@@ -38,7 +38,7 @@ def compute_cells_projection(
     """
     Compute and set ``vector_of_projected_metacell_per_cell``, ``vector_of_projected_block_per_cell``,
     ``vector_of_projected_modules_z_score_per_cell`` and ``vector_of_is_deviant_per_cell``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/project_cells.html#Metacells.ProjectCells.compute_cells_projection!>`__
+    :jl:`documentation <project_cells.html#Metacells.ProjectCells.compute_cells_projection!>`
     for details.
     """
     jl.Metacells.compute_cells_projection_b(
@@ -70,10 +70,10 @@ def compute_matrix_of_correlation_between_neighborhood_cells_and_projected_metac
     Compute and set
     ``matrix_of_correlation_between_neighborhood_cells_and_projected_metacells_per_gene_per_projected_block``. See the
     Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/project_cells.html#Metacells.ProjectCells.compute_matrix_of_correlation_between_neighborhood_cells_and_projected_metacells_per_gene_per_projected_block!>`__
+    :jl:`documentation <project_cells.html#Metacells.ProjectCells.compute_matrix_of_correlation_between_neighborhood_cells_and_projected_metacells_per_gene_per_projected_block!>`
     for details.
-    """
-    jl.Metacells.compute_matrix_of_correlation_between_neighborhood_cells_and_projected_metacells_per_gene_per_projected_block_b(
+    """  # noqa: E501
+    jl.Metacells.compute_matrix_of_correlation_between_neighborhood_cells_and_projected_metacells_per_gene_per_projected_block_b(  # noqa: E501
         query_daf=query_daf,
         atlas_daf=atlas_daf,
         **_given(
@@ -94,9 +94,9 @@ def compute_vector_of_correlation_between_cells_and_projected_metacells(
 ) -> None:
     """
     Compute and set (in query) ``vector_of_correlation_between_cells_and_projected_metacells_per_gene``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/project_cells.html#Metacells.ProjectCells.compute_vector_of_correlation_between_cells_and_projected_metacells!>`__
+    :jl:`documentation <project_cells.html#Metacells.ProjectCells.compute_vector_of_correlation_between_cells_and_projected_metacells!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_vector_of_correlation_between_cells_and_projected_metacells_b(
         query_daf=query_daf,
         atlas_daf=atlas_daf,

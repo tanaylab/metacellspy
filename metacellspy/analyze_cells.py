@@ -1,6 +1,6 @@
 """
 Compute per-cell data. See the Julia
-`documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_cells.html>`__ for details.
+:jl:`documentation <analyze_cells.html>` for details.
 """
 
 from dafpy import DafReader
@@ -24,7 +24,7 @@ def compute_vector_of_total_UMIs_per_cell(  # pylint: disable=invalid-name
 ) -> None:
     """
     Compute and set ``vector_of_total_UMIs_per_cell``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_cells.html#Metacells.AnalyzeCells.compute_vector_of_total_UMIs_per_cell!>`__
+    :jl:`documentation <analyze_cells.html#Metacells.AnalyzeCells.compute_vector_of_total_UMIs_per_cell!>`
     for details.
     """
     jl.Metacells.compute_vector_of_total_UMIs_per_cell_b(
@@ -43,7 +43,7 @@ def compute_vector_of_is_base_outlier_per_cell(  # pylint: disable=invalid-name
 ) -> None:
     """
     Compute and set ``vector_of_is_base_outlier_per_cell``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_cells.html#Metacells.AnalyzeCells.compute_vector_of_is_base_outlier_per_cell!>`__
+    :jl:`documentation <analyze_cells.html#Metacells.AnalyzeCells.compute_vector_of_is_base_outlier_per_cell!>`
     for details.
     """
     jl.Metacells.compute_vector_of_is_base_outlier_per_cell_b(

@@ -1,6 +1,6 @@
 """
 Compute per-gene data. See the Julia
-`documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_genes.html>`__ for details.
+:jl:`documentation <analyze_genes.html>` for details.
 """
 
 # Some computations here take the same keywords as ones in ``analyze_blocks.py``, which makes the shared wrapping idiom
@@ -40,7 +40,7 @@ def compute_gene_report(
 ) -> pd.DataFrame:
     """
     Return a per-marker-gene report as a ``DataFrame``, one row per marker gene, sorted by ``rank``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_genes.html#Metacells.AnalyzeGenes.compute_gene_report>`__
+    :jl:`documentation <analyze_genes.html#Metacells.AnalyzeGenes.compute_gene_report>`
     for details.
     """
     result = jl.Metacells.compute_gene_report(
@@ -61,7 +61,7 @@ def compute_skeleton_report(
     """
     Return a per-skeleton-gene report as a ``DataFrame``, one row per skeleton gene, sorted by the total number of
     markers most correlated with it (descending). See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_genes.html#Metacells.AnalyzeGenes.compute_skeleton_report>`__
+    :jl:`documentation <analyze_genes.html#Metacells.AnalyzeGenes.compute_skeleton_report>`
     for details.
     """
     result = jl.Metacells.compute_skeleton_report(
@@ -83,9 +83,9 @@ def compute_vector_of_is_correlated_with_skeleton_per_gene(
 ) -> None:
     """
     Compute and set ``vector_of_is_correlated_with_skeleton_per_gene``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_genes.html#Metacells.AnalyzeGenes.compute_vector_of_is_correlated_with_skeleton_per_gene!>`__
+    :jl:`documentation <analyze_genes.html#Metacells.AnalyzeGenes.compute_vector_of_is_correlated_with_skeleton_per_gene!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_vector_of_is_correlated_with_skeleton_per_gene_b(
         daf,
         **_given(
@@ -109,7 +109,7 @@ def compute_vector_of_is_marker_per_gene(
 ) -> None:
     """
     Compute and set ``vector_of_is_marker_per_gene``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_genes.html#Metacells.AnalyzeGenes.compute_vector_of_is_marker_per_gene!>`__
+    :jl:`documentation <analyze_genes.html#Metacells.AnalyzeGenes.compute_vector_of_is_marker_per_gene!>`
     for details.
     """
     jl.Metacells.compute_vector_of_is_marker_per_gene_b(
@@ -132,7 +132,7 @@ def compute_vector_of_is_skeleton_per_gene(
 ) -> None:
     """
     Compute and set ``vector_of_is_skeleton_per_gene``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_genes.html#Metacells.AnalyzeGenes.compute_vector_of_is_skeleton_per_gene!>`__
+    :jl:`documentation <analyze_genes.html#Metacells.AnalyzeGenes.compute_vector_of_is_skeleton_per_gene!>`
     for details.
     """
     jl.Metacells.compute_vector_of_is_skeleton_per_gene_b(
@@ -152,7 +152,7 @@ def compute_vector_of_marker_rank_per_gene(
 ) -> None:
     """
     Compute and set ``vector_of_marker_rank_per_gene``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_genes.html#Metacells.AnalyzeGenes.compute_vector_of_marker_rank_per_gene!>`__
+    :jl:`documentation <analyze_genes.html#Metacells.AnalyzeGenes.compute_vector_of_marker_rank_per_gene!>`
     for details.
     """
     jl.Metacells.compute_vector_of_marker_rank_per_gene_b(
@@ -178,7 +178,7 @@ def fetch_gmara_vector_of_is_regulator_per_gene(
 ) -> None:
     """
     Fetch and set ``vector_of_is_regulator_per_gene`` from ``Gmara``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_genes.html#Metacells.AnalyzeGenes.fetch_gmara_vector_of_is_regulator_per_gene!>`__
+    :jl:`documentation <analyze_genes.html#Metacells.AnalyzeGenes.fetch_gmara_vector_of_is_regulator_per_gene!>`
     for details.
     """
     jl.Metacells.fetch_gmara_vector_of_is_regulator_per_gene_b(
@@ -208,9 +208,9 @@ def fetch_gmara_vector_of_is_transcription_factor_per_gene(
 ) -> None:
     """
     Fetch and set ``vector_of_is_transcription_factor_per_gene`` from ``Gmara``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_genes.html#Metacells.AnalyzeGenes.fetch_gmara_vector_of_is_transcription_factor_per_gene!>`__
+    :jl:`documentation <analyze_genes.html#Metacells.AnalyzeGenes.fetch_gmara_vector_of_is_transcription_factor_per_gene!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.fetch_gmara_vector_of_is_transcription_factor_per_gene_b(
         daf,
         species=species,
@@ -231,7 +231,7 @@ def rank_variables(
     """
     Given some ``score_per_variable_per_observation`` matrix, return a vector of the rank of each variable such that the
     "most significant" variables are first. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_genes.html#Metacells.AnalyzeGenes.rank_variables>`__
+    :jl:`documentation <analyze_genes.html#Metacells.AnalyzeGenes.rank_variables>`
     for details.
     """
     result = jl.Metacells.rank_variables(

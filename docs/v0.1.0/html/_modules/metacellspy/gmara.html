@@ -73,7 +73,7 @@
   <h1>Source code for metacellspy.gmara</h1><div class="highlight"><pre>
 <span></span><span class="sd">"""</span>
 <span class="sd">Fetch gene lists from the Gmara service. See the Julia</span>
-<span class="sd">`documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/gmara.html&gt;`__ for details.</span>
+<span class="sd">:jl:`documentation &lt;gmara.html&gt;` for details.</span>
 <span class="sd">"""</span>
 
 <span class="kn">from</span><span class="w"> </span><span class="nn">functools</span><span class="w"> </span><span class="kn">import</span> <span class="n">cached_property</span>
@@ -136,7 +136,7 @@
 <span class="sd">    The consistency of the Ensembl identifier of a gene name with the mappings of Gmara, as returned by</span>
 <span class="sd">    :py:func:`verify_consistent_ensembl_genes`. The ``normalized_ensembl`` is ``None`` if the ``ensembl`` is not in the</span>
 <span class="sd">    form of an Ensembl identifier. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/gmara.html#Metacells.Gmara.EnsemblConsistency&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;gmara.html#Metacells.Gmara.EnsemblConsistency&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
 
@@ -166,7 +166,7 @@
 <span class="sd">    The mappings of gene names to EnsemblGenes of some version of Gmara for some species, as returned by</span>
 <span class="sd">    :py:func:`fetch_gmara_ensembl_genes`. The ``ensembls_of_name`` and ``final_ensembls_of_ensembl`` are converted from</span>
 <span class="sd">    Julia when first accessed. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/gmara.html#Metacells.Gmara.GmaraEnsemblGenes&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;gmara.html#Metacells.Gmara.GmaraEnsemblGenes&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
 
@@ -198,7 +198,7 @@
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Return the EnsemblGene of each of the ``names``, or empty if it maps to none or to several. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/gmara.html#Metacells.Gmara.collect_ensembl_genes&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;gmara.html#Metacells.Gmara.collect_ensembl_genes&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">result</span> <span class="o">=</span> <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">collect_ensembl_genes</span><span class="p">(</span>
@@ -214,7 +214,7 @@
 <span class="k">def</span><span class="w"> </span><span class="nf">empty_gmara_cache</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    All requests are cached in-memory. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/gmara.html#Metacells.Gmara.empty_gmara_cache!&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;gmara.html#Metacells.Gmara.empty_gmara_cache!&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">empty_gmara_cache_b</span><span class="p">()</span></div>
@@ -233,7 +233,7 @@
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">GmaraEnsemblGenes</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Fetch the mappings of gene names to EnsemblGenes of some ``version`` of Gmara for some ``species``. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/gmara.html#Metacells.Gmara.fetch_gmara_ensembl_genes&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;gmara.html#Metacells.Gmara.fetch_gmara_ensembl_genes&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">result</span> <span class="o">=</span> <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">fetch_gmara_ensembl_genes</span><span class="p">(</span>
@@ -263,7 +263,7 @@
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Return the set of names of a ``version`` of a ``list`` in a ``namespace`` of genes of some ``species``. See the</span>
 <span class="sd">    Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/gmara.html#Metacells.Gmara.gmara_genes&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;gmara.html#Metacells.Gmara.gmara_genes&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">result</span> <span class="o">=</span> <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">gmara_genes</span><span class="p">(</span>
@@ -295,7 +295,7 @@
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Return a mask with, for each of the ``names`` in the ``namespace``, whether it is in some ``version`` of a Gmara</span>
 <span class="sd">    ``list`` for some ``species``. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/gmara.html#Metacells.Gmara.gmara_genes_mask&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;gmara.html#Metacells.Gmara.gmara_genes_mask&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">result</span> <span class="o">=</span> <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">gmara_genes_mask</span><span class="p">(</span>
@@ -323,7 +323,7 @@
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Normalize a gene name in some namespace. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/gmara.html#Metacells.Gmara.normalize_gene_name&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;gmara.html#Metacells.Gmara.normalize_gene_name&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">result</span> <span class="o">=</span> <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">normalize_gene_name</span><span class="p">(</span>
@@ -353,7 +353,7 @@
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Set a gene property mask in ``daf`` based on some ``version`` of a Gmara ``list`` of some ``namespace`` for some</span>
 <span class="sd">    ``species``. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/gmara.html#Metacells.Gmara.set_gmara_genes_mask!&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;gmara.html#Metacells.Gmara.set_gmara_genes_mask!&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">result</span> <span class="o">=</span> <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">set_gmara_genes_mask_b</span><span class="p">(</span>
@@ -385,7 +385,7 @@
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Verify that the Ensembl identifier of each of the ``names`` is consistent with the ``gmara_ensembl_genes``. Returns</span>
 <span class="sd">    the :py:class:`EnsemblConsistency` of each name, in the same order. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/gmara.html#Metacells.Gmara.verify_consistent_ensembl_genes&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;gmara.html#Metacells.Gmara.verify_consistent_ensembl_genes&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">result</span> <span class="o">=</span> <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">verify_consistent_ensembl_genes</span><span class="p">(</span>

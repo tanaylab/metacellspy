@@ -1,6 +1,6 @@
 """
 Compute per-block data. See the Julia
-`documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html>`__ for details.
+:jl:`documentation <analyze_blocks.html>` for details.
 """
 
 # Some computations here take the same keywords as ones in ``analyze_genes.py``, which makes the shared wrapping idiom
@@ -22,7 +22,7 @@ __all__ = [
     "compute_matrix_of_confusion_by_closest_by_pertinent_markers_per_block_per_block",
     "compute_matrix_of_confusion_by_closest_by_pertinent_markers_per_metacell_per_block",
     "compute_matrix_of_correlation_between_base_neighborhood_cells_and_projected_metacells_per_gene_per_base_block",
-    "compute_matrix_of_correlation_between_base_neighborhood_cells_and_projected_punctuated_metacells_per_gene_per_base_block",
+    "compute_matrix_of_correlation_between_base_neighborhood_cells_and_projected_punctuated_metacells_per_gene_per_base_block",  # noqa: E501
     "compute_matrix_of_correlation_between_base_neighborhood_cells_and_punctuated_metacells_per_gene_per_base_block",
     "compute_matrix_of_correlation_between_neighborhood_cells_and_punctuated_metacells_per_gene_per_block",
     "compute_matrix_of_is_correlated_with_skeleton_in_environment_per_gene_per_block",
@@ -64,7 +64,7 @@ def compute_blocks_2d_umap_by_metacells(
     """
     Compute and set ``vector_of_umap_x_per_block`` and ``vector_of_umap_y_per_block`` by taking the mean of the 2D UMAP
     coordinates of the metacells in each block. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_blocks_2d_umap_by_metacells!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_blocks_2d_umap_by_metacells!>`
     for details.
     """
     jl.Metacells.compute_blocks_2d_umap_by_metacells_b(
@@ -83,7 +83,7 @@ def compute_blocks_3d_umap_by_metacells(
     """
     Compute and set ``vector_of_umap_u_per_block``, ``vector_of_umap_v_per_block`` and ``vector_of_umap_w_per_block`` by
     taking the mean of the 3D UMAP coordinates of the metacells in each block. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_blocks_3d_umap_by_metacells!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_blocks_3d_umap_by_metacells!>`
     for details.
     """
     jl.Metacells.compute_blocks_3d_umap_by_metacells_b(
@@ -101,7 +101,7 @@ def compute_matrix_of_UMIs_per_gene_per_block(  # pylint: disable=invalid-name
 ) -> None:
     """
     Compute and set ``matrix_of_UMIs_per_gene_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_UMIs_per_gene_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_UMIs_per_gene_per_block!>`
     for details.
     """
     jl.Metacells.compute_matrix_of_UMIs_per_gene_per_block_b(
@@ -119,9 +119,9 @@ def compute_matrix_of_confusion_by_closest_by_pertinent_markers_per_block_per_bl
 ) -> None:
     """
     Compute and set ``matrix_of_confusion_by_closest_by_pertinent_markers_per_block_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_confusion_by_closest_by_pertinent_markers_per_block_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_confusion_by_closest_by_pertinent_markers_per_block_per_block!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_matrix_of_confusion_by_closest_by_pertinent_markers_per_block_per_block_b(
         daf,
         **_given(
@@ -137,9 +137,9 @@ def compute_matrix_of_confusion_by_closest_by_pertinent_markers_per_metacell_per
 ) -> None:
     """
     Compute and set ``matrix_of_confusion_by_closest_by_pertinent_markers_per_metacell_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_confusion_by_closest_by_pertinent_markers_per_metacell_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_confusion_by_closest_by_pertinent_markers_per_metacell_per_block!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_matrix_of_confusion_by_closest_by_pertinent_markers_per_metacell_per_block_b(
         daf,
         **_given(
@@ -160,10 +160,10 @@ def compute_matrix_of_correlation_between_base_neighborhood_cells_and_projected_
     Compute and set
     ``matrix_of_correlation_between_base_neighborhood_cells_and_projected_metacells_per_gene_per_base_block``. See the
     Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_correlation_between_base_neighborhood_cells_and_projected_metacells_per_gene_per_base_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_correlation_between_base_neighborhood_cells_and_projected_metacells_per_gene_per_base_block!>`
     for details.
-    """
-    jl.Metacells.compute_matrix_of_correlation_between_base_neighborhood_cells_and_projected_metacells_per_gene_per_base_block_b(
+    """  # noqa: E501
+    jl.Metacells.compute_matrix_of_correlation_between_base_neighborhood_cells_and_projected_metacells_per_gene_per_base_block_b(  # noqa: E501
         other_daf=other_daf,
         base_daf=base_daf,
         **_given(
@@ -174,7 +174,7 @@ def compute_matrix_of_correlation_between_base_neighborhood_cells_and_projected_
     )
 
 
-def compute_matrix_of_correlation_between_base_neighborhood_cells_and_projected_punctuated_metacells_per_gene_per_base_block(
+def compute_matrix_of_correlation_between_base_neighborhood_cells_and_projected_punctuated_metacells_per_gene_per_base_block(  # noqa: E501
     *,
     other_daf: DafWriter,
     base_daf: DafReader,
@@ -186,10 +186,10 @@ def compute_matrix_of_correlation_between_base_neighborhood_cells_and_projected_
     Compute and set
     ``matrix_of_correlation_between_base_neighborhood_cells_and_projected_punctuated_metacells_per_gene_per_base_block``.
     See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_correlation_between_base_neighborhood_cells_and_projected_punctuated_metacells_per_gene_per_base_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_correlation_between_base_neighborhood_cells_and_projected_punctuated_metacells_per_gene_per_base_block!>`
     for details.
-    """
-    jl.Metacells.compute_matrix_of_correlation_between_base_neighborhood_cells_and_projected_punctuated_metacells_per_gene_per_base_block_b(
+    """  # noqa: E501
+    jl.Metacells.compute_matrix_of_correlation_between_base_neighborhood_cells_and_projected_punctuated_metacells_per_gene_per_base_block_b(  # noqa: E501
         other_daf=other_daf,
         base_daf=base_daf,
         **_given(
@@ -212,10 +212,10 @@ def compute_matrix_of_correlation_between_base_neighborhood_cells_and_punctuated
     Compute and set
     ``matrix_of_correlation_between_base_neighborhood_cells_and_punctuated_metacells_per_gene_per_base_block``. See the
     Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_correlation_between_base_neighborhood_cells_and_punctuated_metacells_per_gene_per_base_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_correlation_between_base_neighborhood_cells_and_punctuated_metacells_per_gene_per_base_block!>`
     for details.
-    """
-    jl.Metacells.compute_matrix_of_correlation_between_base_neighborhood_cells_and_punctuated_metacells_per_gene_per_base_block_b(
+    """  # noqa: E501
+    jl.Metacells.compute_matrix_of_correlation_between_base_neighborhood_cells_and_punctuated_metacells_per_gene_per_base_block_b(  # noqa: E501
         other_daf=other_daf,
         base_daf=base_daf,
         **_given(
@@ -235,9 +235,9 @@ def compute_matrix_of_correlation_between_neighborhood_cells_and_punctuated_meta
     """
     Compute and set ``matrix_of_correlation_between_neighborhood_cells_and_punctuated_metacells_per_gene_per_block``.
     See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_correlation_between_neighborhood_cells_and_punctuated_metacells_per_gene_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_correlation_between_neighborhood_cells_and_punctuated_metacells_per_gene_per_block!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_matrix_of_correlation_between_neighborhood_cells_and_punctuated_metacells_per_gene_per_block_b(
         daf,
         **_given(
@@ -257,9 +257,9 @@ def compute_matrix_of_is_correlated_with_skeleton_in_environment_per_gene_per_bl
 ) -> None:
     """
     Compute and set ``matrix_of_is_correlated_with_skeleton_in_environment_per_gene_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_is_correlated_with_skeleton_in_environment_per_gene_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_is_correlated_with_skeleton_in_environment_per_gene_per_block!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_matrix_of_is_correlated_with_skeleton_in_environment_per_gene_per_block_b(
         daf,
         **_given(
@@ -281,9 +281,9 @@ def compute_matrix_of_is_correlated_with_skeleton_in_neighborhood_per_gene_per_b
 ) -> None:
     """
     Compute and set ``matrix_of_is_correlated_with_skeleton_in_neighborhood_per_gene_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_is_correlated_with_skeleton_in_neighborhood_per_gene_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_is_correlated_with_skeleton_in_neighborhood_per_gene_per_block!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_matrix_of_is_correlated_with_skeleton_in_neighborhood_per_gene_per_block_b(
         daf,
         **_given(
@@ -306,9 +306,9 @@ def compute_matrix_of_is_environment_distinct_per_gene_per_block(
 ) -> None:
     """
     Compute and set ``matrix_of_is_environment_distinct_per_gene_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_is_environment_distinct_per_gene_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_is_environment_distinct_per_gene_per_block!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_matrix_of_is_environment_distinct_per_gene_per_block_b(
         daf,
         **_given(
@@ -333,9 +333,9 @@ def compute_matrix_of_is_environment_marker_per_gene_per_block(
 ) -> None:
     """
     Compute and set ``matrix_of_is_environment_marker_per_gene_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_is_environment_marker_per_gene_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_is_environment_marker_per_gene_per_block!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_matrix_of_is_environment_marker_per_gene_per_block_b(
         daf,
         **_given(
@@ -359,9 +359,9 @@ def compute_matrix_of_is_environment_specific_per_gene_per_metacell(
 ) -> None:
     """
     Compute and set ``matrix_of_is_environment_specific_per_gene_per_metacell``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_is_environment_specific_per_gene_per_metacell!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_is_environment_specific_per_gene_per_metacell!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_matrix_of_is_environment_specific_per_gene_per_metacell_b(
         daf,
         **_given(
@@ -382,9 +382,9 @@ def compute_matrix_of_is_in_environment_per_metacell_per_block(
 ) -> None:
     """
     Compute and set ``matrix_of_is_in_environment_per_metacell_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_is_in_environment_per_metacell_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_is_in_environment_per_metacell_per_block!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_matrix_of_is_in_environment_per_metacell_per_block_b(
         daf,
         **_given(
@@ -409,9 +409,9 @@ def compute_matrix_of_is_in_neighborhood_per_block_per_block(
 ) -> None:
     """
     Compute and set ``matrix_of_is_in_neighborhood_per_block_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_is_in_neighborhood_per_block_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_is_in_neighborhood_per_block_per_block!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_matrix_of_is_in_neighborhood_per_block_per_block_b(
         daf,
         **_given(
@@ -439,9 +439,9 @@ def compute_matrix_of_is_neighborhood_marker_per_gene_per_block(
 ) -> None:
     """
     Compute and set ``matrix_of_is_neighborhood_marker_per_gene_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_is_neighborhood_marker_per_gene_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_is_neighborhood_marker_per_gene_per_block!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_matrix_of_is_neighborhood_marker_per_gene_per_block_b(
         daf,
         **_given(
@@ -462,9 +462,9 @@ def compute_matrix_of_linear_fraction_per_gene_per_block(
 ) -> None:
     """
     Compute and set ``matrix_of_linear_fraction_per_gene_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_linear_fraction_per_gene_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_linear_fraction_per_gene_per_block!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_matrix_of_linear_fraction_per_gene_per_block_b(
         daf,
         **_given(
@@ -481,9 +481,9 @@ def compute_matrix_of_log_linear_fraction_per_gene_per_block(
 ) -> None:
     """
     Compute and set ``matrix_of_log_linear_fraction_per_gene_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_log_linear_fraction_per_gene_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_log_linear_fraction_per_gene_per_block!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_matrix_of_log_linear_fraction_per_gene_per_block_b(
         daf,
         **_given(
@@ -501,9 +501,9 @@ def compute_matrix_of_rms_euclidean_skeleton_fold_distance_between_blocks(
     """
     Compute and set ``matrix_of_rms_euclidean_skeleton_fold_distance_between_blocks``, the root mean square of the
     Euclidean skeleton genes fractions distance between the metacells of the blocks. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_rms_euclidean_skeleton_fold_distance_between_blocks!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_rms_euclidean_skeleton_fold_distance_between_blocks!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_matrix_of_rms_euclidean_skeleton_fold_distance_between_blocks_b(
         daf,
         **_given(
@@ -521,9 +521,9 @@ def compute_matrix_of_rms_euclidean_skeleton_fold_distance_per_metacell_per_bloc
     """
     Compute and set ``matrix_of_rms_euclidean_skeleton_fold_distance_per_metacell_per_block``, the root mean square of
     the Euclidean skeleton genes fractions distance between each metacell and the metacells of each block. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_rms_euclidean_skeleton_fold_distance_per_metacell_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_matrix_of_rms_euclidean_skeleton_fold_distance_per_metacell_per_block!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_matrix_of_rms_euclidean_skeleton_fold_distance_per_metacell_per_block_b(
         daf,
         **_given(
@@ -544,7 +544,7 @@ def compute_module_sharing_at_changed_base_blocks(
     Compute and set ``vector_of_mean_no_module_fraction_in_base_neighborhood_cells_at_improved_base_blocks_per_gene``,
     ``matrix_of_mean_shared_module_fraction_in_base_neighborhood_cells_at_improved_base_blocks_per_regulator_per_gene``
     and their degraded counterparts. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_module_sharing_at_changed_base_blocks!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_module_sharing_at_changed_base_blocks!>`
     for details.
     """
     jl.Metacells.compute_module_sharing_at_changed_base_blocks_b(
@@ -565,9 +565,9 @@ def compute_vector_of_block_closest_by_pertinent_markers_per_cell(
 ) -> None:
     """
     Compute and set ``vector_of_block_closest_by_pertinent_markers_per_cell``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_block_closest_by_pertinent_markers_per_cell!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_block_closest_by_pertinent_markers_per_cell!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_vector_of_block_closest_by_pertinent_markers_per_cell_b(
         daf,
         **_given(
@@ -584,7 +584,7 @@ def compute_vector_of_n_cells_per_block(
 ) -> None:
     """
     Compute and set ``vector_of_n_cells_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_n_cells_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_n_cells_per_block!>`
     for details.
     """
     jl.Metacells.compute_vector_of_n_cells_per_block_b(
@@ -602,7 +602,7 @@ def compute_vector_of_n_environment_cells_per_block(
 ) -> None:
     """
     Compute and set ``vector_of_n_environment_cells_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_n_environment_cells_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_n_environment_cells_per_block!>`
     for details.
     """
     jl.Metacells.compute_vector_of_n_environment_cells_per_block_b(
@@ -620,9 +620,9 @@ def compute_vector_of_n_environment_metacells_per_block(
 ) -> None:
     """
     Compute and set ``vector_of_n_environment_metacells_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_n_environment_metacells_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_n_environment_metacells_per_block!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_vector_of_n_environment_metacells_per_block_b(
         daf,
         **_given(
@@ -638,7 +638,7 @@ def compute_vector_of_n_metacells_per_block(
 ) -> None:
     """
     Compute and set ``vector_of_n_metacells_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_n_metacells_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_n_metacells_per_block!>`
     for details.
     """
     jl.Metacells.compute_vector_of_n_metacells_per_block_b(
@@ -656,7 +656,7 @@ def compute_vector_of_n_neighborhood_blocks_per_block(
 ) -> None:
     """
     Compute and set ``vector_of_n_neighborhood_blocks_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_n_neighborhood_blocks_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_n_neighborhood_blocks_per_block!>`
     for details.
     """
     jl.Metacells.compute_vector_of_n_neighborhood_blocks_per_block_b(
@@ -674,7 +674,7 @@ def compute_vector_of_n_neighborhood_cells_per_block(
 ) -> None:
     """
     The total number of cells in the metacells of the blocks of the neighborhood centered at a block. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_n_neighborhood_cells_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_n_neighborhood_cells_per_block!>`
     for details.
     """
     jl.Metacells.compute_vector_of_n_neighborhood_cells_per_block_b(
@@ -693,9 +693,9 @@ def compute_vector_of_n_neighborhood_metacells_per_block(
     """
     Compute and set ``vector_of_n_neighborhood_metacells_per_block``
     DataAxesFormats.Computations.ContractDocumentation(1) See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_n_neighborhood_metacells_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_n_neighborhood_metacells_per_block!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_vector_of_n_neighborhood_metacells_per_block_b(
         daf,
         **_given(
@@ -711,7 +711,7 @@ def compute_vector_of_total_UMIs_per_block(  # pylint: disable=invalid-name
 ) -> None:
     """
     The total UMIs of non-excluded genes per block. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_total_UMIs_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_total_UMIs_per_block!>`
     for details.
     """
     jl.Metacells.compute_vector_of_total_UMIs_per_block_b(
@@ -729,9 +729,9 @@ def compute_vector_of_total_environment_UMIs_per_block(  # pylint: disable=inval
 ) -> None:
     """
     Compute and set ``vector_of_total_environment_UMIs_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_total_environment_UMIs_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_total_environment_UMIs_per_block!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_vector_of_total_environment_UMIs_per_block_b(
         daf,
         **_given(
@@ -747,9 +747,9 @@ def compute_vector_of_total_neighborhood_UMIs_per_block(  # pylint: disable=inva
 ) -> None:
     """
     Compute and set ``vector_of_total_neighborhood_UMIs_per_block``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_total_neighborhood_UMIs_per_block!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_total_neighborhood_UMIs_per_block!>`
     for details.
-    """
+    """  # noqa: E501
     jl.Metacells.compute_vector_of_total_neighborhood_UMIs_per_block_b(
         daf,
         **_given(
@@ -766,7 +766,7 @@ def compute_vector_of_type_per_block_by_cells(
     """
     Compute and set ``vector_of_type_per_block`` by using the type of the metacells grouped into each block. See the
     Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_type_per_block_by_cells!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_type_per_block_by_cells!>`
     for details.
     """
     jl.Metacells.compute_vector_of_type_per_block_by_cells_b(
@@ -785,7 +785,7 @@ def compute_vector_of_type_per_block_by_metacells(
     """
     Compute and set ``vector_of_type_per_block`` by using the type of the metacells grouped into each block. See the
     Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_type_per_block_by_metacells!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_type_per_block_by_metacells!>`
     for details.
     """
     jl.Metacells.compute_vector_of_type_per_block_by_metacells_b(
@@ -804,7 +804,7 @@ def compute_vector_of_type_per_cell_by_blocks(
     """
     Compute and set ``vector_of_type_per_cell`` by using the type of the blocks the metacells of the cells belong to.
     See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_type_per_cell_by_blocks!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_type_per_cell_by_blocks!>`
     for details.
     """
     jl.Metacells.compute_vector_of_type_per_cell_by_blocks_b(
@@ -823,7 +823,7 @@ def compute_vector_of_type_per_metacell_by_blocks(
     """
     Compute and set ``vector_of_type_per_metacell`` by using the type of the blocks the metacells belong to. See the
     Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_type_per_metacell_by_blocks!>`__
+    :jl:`documentation <analyze_blocks.html#Metacells.AnalyzeBlocks.compute_vector_of_type_per_metacell_by_blocks!>`
     for details.
     """
     jl.Metacells.compute_vector_of_type_per_metacell_by_blocks_b(

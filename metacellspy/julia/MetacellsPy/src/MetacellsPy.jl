@@ -22,9 +22,9 @@ for name in readdir(METACELLSPY_DIRECTORY)
 end
 
 # Whether the Python that `PythonCall` runs imports the `metacellspy` this package belongs to. A precompilation started
-# from plain Julia gets whatever Python `PythonCall` finds, which may lack `metacellspy`, or have a version of it without
-# this package beside it. A directory named `metacellspy` in the working directory is also found, as a namespace with no
-# origin.
+# from plain Julia gets whatever Python `PythonCall` finds, which may lack `metacellspy`, or have a version of it
+# without this package beside it. A directory named `metacellspy` in the working directory is also found, as a
+# namespace with no origin.
 function is_matching_metacellspy()::Bool
     spec = pyimport("importlib.util").find_spec("metacellspy")
     if pyis(spec, pybuiltins.None) || pyis(spec.origin, pybuiltins.None)

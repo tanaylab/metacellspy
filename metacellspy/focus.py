@@ -1,6 +1,6 @@
 """
 Reduce a large set of metacells to a smaller, non-redundant focus set. See the Julia
-`documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/focus.html>`__ for details.
+:jl:`documentation <focus.html>` for details.
 """
 
 from typing import Any
@@ -40,7 +40,7 @@ def compute_focus_metacells(
     """
     Choose the focus metacells of the ``full_daf``, and create the focus axes and skeleton genes mask of the
     ``focus_daf``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/focus.html#Metacells.Focus.compute_focus_metacells!>`__
+    :jl:`documentation <focus.html#Metacells.Focus.compute_focus_metacells!>`
     for details.
     """
     jl.Metacells.compute_focus_metacells_b(
@@ -74,7 +74,7 @@ def copy_focus_metacells_data(
     """
     Copy the data of the ``full_daf`` into the ``focus_daf``, restricted to the focus metacells and cells, except for
     the outputs of the ``excluded_contract`` (a Julia ``Contract``, e.g. of ``prepare_metacells``). See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/focus.html#Metacells.Focus.copy_focus_metacells_data!>`__
+    :jl:`documentation <focus.html#Metacells.Focus.copy_focus_metacells_data!>`
     for details.
     """
     jl.Metacells.copy_focus_metacells_data_b(

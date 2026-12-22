@@ -73,7 +73,7 @@
   <h1>Source code for metacellspy.analyze_genes</h1><div class="highlight"><pre>
 <span></span><span class="sd">"""</span>
 <span class="sd">Compute per-gene data. See the Julia</span>
-<span class="sd">`documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_genes.html&gt;`__ for details.</span>
+<span class="sd">:jl:`documentation &lt;analyze_genes.html&gt;` for details.</span>
 <span class="sd">"""</span>
 
 <span class="c1"># Some computations here take the same keywords as ones in ``analyze_blocks.py``, which makes the shared wrapping idiom</span>
@@ -115,7 +115,7 @@
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Return a per-marker-gene report as a ``DataFrame``, one row per marker gene, sorted by ``rank``. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_genes.html#Metacells.AnalyzeGenes.compute_gene_report&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;analyze_genes.html#Metacells.AnalyzeGenes.compute_gene_report&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">result</span> <span class="o">=</span> <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">compute_gene_report</span><span class="p">(</span>
@@ -139,7 +139,7 @@
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Return a per-skeleton-gene report as a ``DataFrame``, one row per skeleton gene, sorted by the total number of</span>
 <span class="sd">    markers most correlated with it (descending). See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_genes.html#Metacells.AnalyzeGenes.compute_skeleton_report&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;analyze_genes.html#Metacells.AnalyzeGenes.compute_skeleton_report&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">result</span> <span class="o">=</span> <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">compute_skeleton_report</span><span class="p">(</span>
@@ -164,9 +164,9 @@
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Compute and set ``vector_of_is_correlated_with_skeleton_per_gene``. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_genes.html#Metacells.AnalyzeGenes.compute_vector_of_is_correlated_with_skeleton_per_gene!&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;analyze_genes.html#Metacells.AnalyzeGenes.compute_vector_of_is_correlated_with_skeleton_per_gene!&gt;`</span>
 <span class="sd">    for details.</span>
-<span class="sd">    """</span>
+<span class="sd">    """</span>  <span class="c1"># noqa: E501</span>
     <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">compute_vector_of_is_correlated_with_skeleton_per_gene_b</span><span class="p">(</span>
         <span class="n">daf</span><span class="p">,</span>
         <span class="o">**</span><span class="n">_given</span><span class="p">(</span>
@@ -193,7 +193,7 @@
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Compute and set ``vector_of_is_marker_per_gene``. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_genes.html#Metacells.AnalyzeGenes.compute_vector_of_is_marker_per_gene!&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;analyze_genes.html#Metacells.AnalyzeGenes.compute_vector_of_is_marker_per_gene!&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">compute_vector_of_is_marker_per_gene_b</span><span class="p">(</span>
@@ -219,7 +219,7 @@
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Compute and set ``vector_of_is_skeleton_per_gene``. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_genes.html#Metacells.AnalyzeGenes.compute_vector_of_is_skeleton_per_gene!&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;analyze_genes.html#Metacells.AnalyzeGenes.compute_vector_of_is_skeleton_per_gene!&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">compute_vector_of_is_skeleton_per_gene_b</span><span class="p">(</span>
@@ -242,7 +242,7 @@
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Compute and set ``vector_of_marker_rank_per_gene``. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_genes.html#Metacells.AnalyzeGenes.compute_vector_of_marker_rank_per_gene!&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;analyze_genes.html#Metacells.AnalyzeGenes.compute_vector_of_marker_rank_per_gene!&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">compute_vector_of_marker_rank_per_gene_b</span><span class="p">(</span>
@@ -271,7 +271,7 @@
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Fetch and set ``vector_of_is_regulator_per_gene`` from ``Gmara``. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_genes.html#Metacells.AnalyzeGenes.fetch_gmara_vector_of_is_regulator_per_gene!&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;analyze_genes.html#Metacells.AnalyzeGenes.fetch_gmara_vector_of_is_regulator_per_gene!&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">fetch_gmara_vector_of_is_regulator_per_gene_b</span><span class="p">(</span>
@@ -304,9 +304,9 @@
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Fetch and set ``vector_of_is_transcription_factor_per_gene`` from ``Gmara``. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_genes.html#Metacells.AnalyzeGenes.fetch_gmara_vector_of_is_transcription_factor_per_gene!&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;analyze_genes.html#Metacells.AnalyzeGenes.fetch_gmara_vector_of_is_transcription_factor_per_gene!&gt;`</span>
 <span class="sd">    for details.</span>
-<span class="sd">    """</span>
+<span class="sd">    """</span>  <span class="c1"># noqa: E501</span>
     <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">fetch_gmara_vector_of_is_transcription_factor_per_gene_b</span><span class="p">(</span>
         <span class="n">daf</span><span class="p">,</span>
         <span class="n">species</span><span class="o">=</span><span class="n">species</span><span class="p">,</span>
@@ -330,7 +330,7 @@
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Given some ``score_per_variable_per_observation`` matrix, return a vector of the rank of each variable such that the</span>
 <span class="sd">    "most significant" variables are first. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/analyze_genes.html#Metacells.AnalyzeGenes.rank_variables&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;analyze_genes.html#Metacells.AnalyzeGenes.rank_variables&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">result</span> <span class="o">=</span> <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">rank_variables</span><span class="p">(</span>

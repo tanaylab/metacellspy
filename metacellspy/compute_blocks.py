@@ -1,6 +1,6 @@
 """
 Group metacells into blocks. See the Julia
-`documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/compute_blocks.html>`__ for details.
+:jl:`documentation <compute_blocks.html>` for details.
 """
 
 from dafpy import DafWriter
@@ -31,7 +31,7 @@ def compute_metacells_blocks(
 ) -> None:
     """
     Compute and set the ``block_axis`` and ``vector_of_block_per_metacell``. See the Julia
-    `documentation <https://tanaylab.github.io/Metacells.jl/v0.1.0/compute_blocks.html#Metacells.ComputeBlocks.compute_metacells_blocks!>`__
+    :jl:`documentation <compute_blocks.html#Metacells.ComputeBlocks.compute_metacells_blocks!>`
     for details.
     """
     jl.Metacells.compute_metacells_blocks_b(

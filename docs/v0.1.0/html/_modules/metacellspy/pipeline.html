@@ -73,7 +73,7 @@
   <h1>Source code for metacellspy.pipeline</h1><div class="highlight"><pre>
 <span></span><span class="sd">"""</span>
 <span class="sd">Run whole stages of the metacells pipeline. See the Julia</span>
-<span class="sd">`documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html&gt;`__ for details.</span>
+<span class="sd">:jl:`documentation &lt;pipeline.html&gt;` for details.</span>
 <span class="sd">"""</span>
 
 <span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Any</span>
@@ -120,7 +120,7 @@
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Bring in the base metacells the sharpening pipeline starts with. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html#Metacells.Pipeline.import_base_metacells!&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;pipeline.html#Metacells.Pipeline.import_base_metacells!&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">import_base_metacells_b</span><span class="p">(</span>
@@ -142,7 +142,7 @@
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Aggregate the cells of each metacell into the metacell, and find the marker genes and how they correlate with</span>
 <span class="sd">    each other. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html#Metacells.Pipeline.prepare_metacells!&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;pipeline.html#Metacells.Pipeline.prepare_metacells!&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">prepare_metacells_b</span><span class="p">(</span>
@@ -167,7 +167,7 @@
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Reduce the metacells of ``full_daf`` to a non-redundant focus set in ``focus_daf``, which can then be analyzed and</span>
 <span class="sd">    sharpened like any other metacells. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html#Metacells.Pipeline.focus_metacells!&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;pipeline.html#Metacells.Pipeline.focus_metacells!&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">focus_metacells_b</span><span class="p">(</span>
@@ -195,7 +195,7 @@
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Compute more advanced properties based on the metacells, taking into account gene masks. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html#Metacells.Pipeline.analyze_metacells!&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;pipeline.html#Metacells.Pipeline.analyze_metacells!&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">analyze_metacells_b</span><span class="p">(</span>
@@ -222,7 +222,7 @@
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Say how well the metacells describe the cells they were aggregated from, judged in the locations of the manifold</span>
 <span class="sd">    the ``score_daf`` repository laid out. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html#Metacells.Pipeline.qc_metacells!&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;pipeline.html#Metacells.Pipeline.qc_metacells!&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">qc_metacells_b</span><span class="p">(</span>
@@ -245,7 +245,7 @@
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Prepare analyzed metacells to serve as the atlas that cells are projected onto. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html#Metacells.Pipeline.prepare_atlas!&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;pipeline.html#Metacells.Pipeline.prepare_atlas!&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">prepare_atlas_b</span><span class="p">(</span>
@@ -275,7 +275,7 @@
 <span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Run one round of sharpening: regroup the cells into new metacells, aggregate and analyze them, and score them</span>
 <span class="sd">    against the ``score_daf``. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html#Metacells.Pipeline.sharpen_round!&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;pipeline.html#Metacells.Pipeline.sharpen_round!&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">sharpen_round_b</span><span class="p">(</span>
@@ -301,7 +301,7 @@
 <span class="sd">    One round of the :py:func:`sharpening_rounds`. The ``index`` is the number of the round, starting at 1. The</span>
 <span class="sd">    ``previous_daf`` is the metacells of the round before this one. The ``metacells_prefix`` and the ``blocks_prefix``</span>
 <span class="sd">    are this round's prefixes. The rest are as given to :py:func:`sharpening_rounds`. See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html#Metacells.Pipeline.SharpeningRound&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;pipeline.html#Metacells.Pipeline.SharpeningRound&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
 
@@ -332,7 +332,7 @@
 <span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Run this round, creating a repository with the ``name`` in the round's ``directory``, and return it. Any of the</span>
 <span class="sd">        round's parameters can be overridden for this round only. See the Julia</span>
-<span class="sd">        `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html#Metacells.Pipeline.run!&gt;`__</span>
+<span class="sd">        :jl:`documentation &lt;pipeline.html#Metacells.Pipeline.run!&gt;`</span>
 <span class="sd">        for details.</span>
 <span class="sd">        """</span>
         <span class="n">sharp_daf</span> <span class="o">=</span> <span class="n">wrap_daf</span><span class="p">(</span>
@@ -381,7 +381,7 @@
 <span class="sd">            metacells_daf = sharpening_round.run(f"metacells.R{sharpening_round.index}")</span>
 
 <span class="sd">    See the Julia</span>
-<span class="sd">    `documentation &lt;https://tanaylab.github.io/Metacells.jl/v0.1.0/pipeline.html#Metacells.Pipeline.sharpening_rounds&gt;`__</span>
+<span class="sd">    :jl:`documentation &lt;pipeline.html#Metacells.Pipeline.sharpening_rounds&gt;`</span>
 <span class="sd">    for details.</span>
 <span class="sd">    """</span>
     <span class="n">rounds</span> <span class="o">=</span> <span class="n">jl</span><span class="o">.</span><span class="n">Metacells</span><span class="o">.</span><span class="n">sharpening_rounds</span><span class="p">(</span>
