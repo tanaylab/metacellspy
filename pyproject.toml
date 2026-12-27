@@ -23,6 +23,7 @@ dependencies = [
     "juliacall",
     "numpy",
     "pandas",
+    "scipy",
 ]
 
 [project.optional-dependencies]

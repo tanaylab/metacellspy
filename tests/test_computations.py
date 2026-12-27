@@ -28,7 +28,7 @@ def test_total_UMIs_per_cell() -> None:  # pylint: disable=invalid-name
 
     totals = daf.get_np_vector("cell", "total_UMIs")
     assert totals.shape == (N_CELLS,)
-    expected = daf.get_np_matrix("cell", "gene", "UMIs").sum(axis=1)
+    expected = np.asarray(daf.get_np_matrix("cell", "gene", "UMIs").sum(axis=1)).ravel()
     np.testing.assert_array_equal(totals, expected)
 
 

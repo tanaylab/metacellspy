@@ -7,6 +7,7 @@ session does not compile it again. It is not part of the API, so the package doe
 
 import dafpy as dp
 import numpy as np
+import scipy.sparse as sp  # type: ignore
 
 from .analyze_cells import compute_vector_of_total_UMIs_per_cell
 from .analyze_genes import compute_vector_of_is_marker_per_gene
@@ -30,7 +31,8 @@ def run_workload() -> None:
     daf.add_axis("cell", np.array([f"cell{index}" for index in range(N_CELLS)], dtype=str))
     daf.add_axis("gene", np.array([f"gene{index}" for index in range(N_GENES)], dtype=str))
     daf.add_axis("metacell", np.array([f"metacell{index}" for index in range(N_METACELLS)], dtype=str))
-    umis = np.asfortranarray(np.arange(N_CELLS * N_GENES, dtype=np.uint32).reshape(N_CELLS, N_GENES) % 7)
+    # Metacells.jl takes the UMIs of the cells only as a sparse matrix.
+    umis = sp.csc_matrix(np.arange(N_CELLS * N_GENES, dtype=np.uint32).reshape(N_CELLS, N_GENES) % 7)
     daf.set_matrix("cell", "gene", "UMIs", umis, relayout=True)
     daf.set_vector("gene", "is_excluded", np.zeros(N_GENES, dtype=bool))
     daf.set_vector(
